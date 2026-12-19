@@ -1,25 +1,25 @@
 class Garmincli < Formula
   desc "Unofficial command-line tool for your own Garmin Connect data. Not affiliated with Garmin."
   homepage "https://github.com/josep-audenis/garmin-cli"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.3.0/garmincli-aarch64-apple-darwin.tar.xz"
-      sha256 "fad61c3d303864081bd5f93d1945bae5390425ae2317d5aca9bfe3382088b749"
+      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.4.0/garmincli-aarch64-apple-darwin.tar.xz"
+      sha256 "aa490e67a352a589177bb218b2301ca50cd82e60c9e45d4ee96978338c135d18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.3.0/garmincli-x86_64-apple-darwin.tar.xz"
-      sha256 "d2ba75bc55fdbb5d5d414547dd0b624cb9b2c9d575a63374b7462eaf4af80077"
+      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.4.0/garmincli-x86_64-apple-darwin.tar.xz"
+      sha256 "14649be231c11a7a8cd06ccec182ab9aba8a670714fd384ae86b5696f7a751c4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.3.0/garmincli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7c3207840ae28bfcfc42e31dcd400681c531b64f3d1b39ce1377451f33b2c732"
+      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.4.0/garmincli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e658cb8daf130d50cf5c1ee8f670693e82e00b940a958057ef3b5144cf57ae8a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.3.0/garmincli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "48fac3fc2c6aab6644e81686611b7091ed3cb9c0b4e988ae0c9132263996497c"
+      url "https://github.com/josep-audenis/garmin-cli/releases/download/v0.4.0/garmincli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1fcae695f3cfd2aa749c0849e318d5affd7003ea0e1f0273f890c27171d9e6b2"
     end
   end
   license "MIT"
